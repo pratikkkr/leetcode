@@ -10,6 +10,7 @@ DSA practice repo — pattern-based LeetCode solutions in Python with approach n
 | [0004-median-of-two-sorted-arrays](https://github.com/pratikkkr/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/pratikkkr/leetcode/tree/master/0011-container-with-most-water) |
 | [0037-sudoku-solver](https://github.com/pratikkkr/leetcode/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/pratikkkr/leetcode/tree/master/0039-combination-sum) |
 | [0054-spiral-matrix](https://github.com/pratikkkr/leetcode/tree/master/0054-spiral-matrix) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pratikkkr/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/pratikkkr/leetcode/tree/master/0486-predict-the-winner) |
@@ -44,6 +45,7 @@ DSA practice repo — pattern-based LeetCode solutions in Python with approach n
 | ------- |
 | [0022-generate-parentheses](https://github.com/pratikkkr/leetcode/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/pratikkkr/leetcode/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/pratikkkr/leetcode/tree/master/0039-combination-sum) |
 ## Matrix
 |  |
 | ------- |
