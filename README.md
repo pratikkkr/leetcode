@@ -66,6 +66,7 @@ DSA practice repo — pattern-based LeetCode solutions in Python with approach n
 | [0070-climbing-stairs](https://github.com/pratikkkr/leetcode/tree/master/0070-climbing-stairs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pratikkkr/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/pratikkkr/leetcode/tree/master/0486-predict-the-winner) |
+| [0507-perfect-number](https://github.com/pratikkkr/leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/pratikkkr/leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/pratikkkr/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1927-sum-game](https://github.com/pratikkkr/leetcode/tree/master/1927-sum-game) |
